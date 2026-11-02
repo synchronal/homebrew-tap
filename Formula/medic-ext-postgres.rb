@@ -4,8 +4,8 @@ class MedicExtPostgres < Formula
   license "MIT"
 
   revision 0
-  sha256 "4f4e9c07a8aa855fc29153b4fd629730465d8bc183fbd8d4be211ff23ac2eba0"
-  version "2.0.1"
+  sha256 "dd1e32f02fd8ca00468e894d854c05f24b3b36df47e47ff9156070f5f1179d90"
+  version "2.1.0"
 
   url "https://github.com/synchronal/medic-ext-postgres/releases/download/v#{version}/medic-ext-postgres-darwin-universal.tar.gz"
 
