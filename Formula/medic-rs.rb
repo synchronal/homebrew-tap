@@ -4,16 +4,16 @@ class MedicRs < Formula
   license "MIT"
 
   revision 0
-  version "2.23.3"
+  version "2.24.0"
 
   on_arm do
     url "https://github.com/synchronal/medic-rs/releases/download/v#{version}/medic-darwin-arm64.tar.gz"
-    sha256 "98cda251b28d34a9db4ee6f800bbd50dd861e791c873eea75c271bca701ad01f"
+    sha256 "610add16d6306a6dd72c80f28da76ed6657013758f2f0a8eb3a07afaf719c9f1"
   end
 
   on_intel do
     url "https://github.com/synchronal/medic-rs/releases/download/v#{version}/medic-darwin-x86_64.tar.gz"
-    sha256 "98496ad1843e971e5117ebf9d55719848ca741b49387989a52fb122ad67d64f1"
+    sha256 "5801bf383bfe139a6e9e4405af43e902556bbf5562ecba00b3a3b2734d739103"
   end
 
   depends_on "git"
